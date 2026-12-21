@@ -1,6 +1,6 @@
 # Stage 1: build the UI. Dependency manifests are copied first so the install
 # layer is reused whenever only application source changes.
-FROM node:24-alpine AS ui
+FROM node:26-alpine AS ui
 WORKDIR /src/ui
 
 COPY ui/package.json ui/yarn.lock ./
